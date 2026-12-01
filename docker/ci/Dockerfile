@@ -5,7 +5,7 @@
 # It is not recommended for use beyond testing scenarios.
 ##############################################################################
 
-FROM quay.io/fedora/fedora@sha256:663418cf21af959da6ab3ba8da9929d004392b702717be692b1da0bf3cb15504
+FROM quay.io/fedora/fedora@sha256:fbe1575f6e7554c556c99aa0e5c3e6d587944b7d99e6d1cb82f4ad939f312e9f
 MAINTAINER Luke Hinds <lhinds@redhat.com>
 LABEL version="1.2.0" description="Keylime - Bootstrapping and Maintaining Trust in the Cloud"
 
